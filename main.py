@@ -28,12 +28,12 @@ porsche_str = res_parse_list[vybir - 1]
 price = float(porsche_str.replace("від ", "").replace("грн*", "").replace("грн", "").replace(" ", "").replace("\xa0", "").replace("&nbsp;", ""))
 print("ціна авто:", price, "грн")
 
-dohid = int(input("введіть зп: "))
-vytraty = int(input("введіть витрати на їжу і одяг: "))
+дохід = int(input("введіть зп: "))
+витрати = int(input("введіть витрати на їжу і одяг: "))
 
-zalishok = dohid - vytraty
-misyaci = price / zalishok
-roky = misyaci / 12
+залишок = дохід - витрати
+місяці = price / залишок
+роки = місяці / 12
 
-print("потрібно місяців:", round(misyaci, 1))
-print("потрібно років:", round(roky, 1))
+print("потрібно місяців:", round(місяці, 1))
+print("потрібно років:", round(роки, 1))
